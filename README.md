@@ -1,5 +1,7 @@
 # NanoGPT
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/19EX6X_q_KbmjtFu2hfE7z_gqvOsVvMTA)
+
 A minimal GPT language model implemented from scratch in PyTorch, designed to run in Google Colab with GPU acceleration. This notebook walks through every component of a transformer-based language model -- from character-level tokenization and token embeddings to causal self-attention and autoregressive text generation.
 
 ---
@@ -97,8 +99,9 @@ The notebook is organized into the following sections:
 
 ## Running in Google Colab
 
-1. Open the notebook in Colab (upload or open from GitHub)
-2. Ensure GPU runtime is enabled: `Runtime > Change runtime type > T4 GPU`
+Click the badge above or use this direct link: [Open in Colab](https://colab.research.google.com/drive/19EX6X_q_KbmjtFu2hfE7z_gqvOsVvMTA)
+
+1. Ensure GPU runtime is enabled: `Runtime > Change runtime type > T4 GPU`
 3. Upload your training data as `algorithms_dataset.txt` to the Colab environment
 4. Run all cells sequentially
 
